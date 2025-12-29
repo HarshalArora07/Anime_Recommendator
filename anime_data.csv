@@ -1,0 +1,85 @@
+name,genre,rating,length
+Attack on Titan,Action,9,Long
+Naruto,Action,8,Long
+Naruto Shippuden,Action,9,Long
+One Piece,Adventure,9,Long
+Dragon Ball Z,Action,8,Long
+Dragon Ball Super,Action,8,Long
+Bleach,Action,8,Long
+Black Clover,Fantasy,8,Long
+My Hero Academia,Action,8,Long
+Fairy Tail,Fantasy,8,Long
+Hunter x Hunter,Adventure,9,Long
+Vinland Saga,Action,9,Medium
+Fullmetal Alchemist Brotherhood,Action,9,Medium
+Demon Slayer,Action,8,Medium
+Jujutsu Kaisen,Action,8,Medium
+Tokyo Revengers,Action,8,Medium
+Mob Psycho 100,Action,9,Medium
+Solo Leveling,Fantasy,9,Medium
+Chainsaw Man,Action,8,Short
+One Punch Man,Action,8,Short
+Cyberpunk Edgerunners,Action,9,Short
+Akame ga Kill,Action,8,Short
+Dororo,Action,8,Medium
+Fire Force,Action,7,Medium
+God of High School,Action,7,Short
+
+Death Note,Thriller,9,Medium
+Steins Gate,Thriller,9,Medium
+Monster,Thriller,9,Long
+Erased,Thriller,8,Short
+The Promised Neverland,Thriller,9,Medium
+Psycho Pass,Thriller,8,Medium
+Another,Horror,7,Short
+Parasyte,Horror,8,Medium
+Tokyo Ghoul,Horror,8,Medium
+Devilman Crybaby,Horror,8,Short
+Ajin,Horror,7,Medium
+
+Your Name,Romance,9,Short
+A Silent Voice,Drama,9,Short
+Weathering With You,Romance,8,Short
+I Want to Eat Your Pancreas,Drama,9,Short
+5 Centimeters per Second,Romance,8,Short
+Your Lie in April,Romance,9,Medium
+Clannad,Romance,8,Medium
+Clannad After Story,Drama,9,Medium
+Toradora,Romance,8,Medium
+Horimiya,Romance,8,Short
+Orange,Drama,8,Short
+Anohana,Drama,9,Short
+Violet Evergarden,Drama,9,Medium
+
+Spirited Away,Fantasy,9,Short
+Howl's Moving Castle,Fantasy,9,Short
+Princess Mononoke,Fantasy,9,Short
+No Game No Life,Fantasy,8,Short
+Made in Abyss,Fantasy,9,Medium
+Re Zero,Fantasy,8,Long
+Overlord,Fantasy,8,Long
+That Time I Got Reincarnated as a Slime,Fantasy,8,Long
+The Rising of the Shield Hero,Fantasy,8,Long
+Mushoku Tensei,Fantasy,9,Long
+
+Haikyuu,Sports,9,Medium
+Blue Lock,Sports,8,Medium
+Kuroko no Basket,Sports,8,Long
+Free,Sports,7,Medium
+Yuri on Ice,Sports,8,Short
+Ace of Diamond,Sports,8,Long
+Hajime no Ippo,Sports,9,Long
+
+Spy x Family,Comedy,8,Medium
+Gintama,Comedy,9,Long
+Konosuba,Comedy,8,Medium
+The Disastrous Life of Saiki K,Comedy,8,Medium
+Nichijou,Comedy,7,Short
+Asobi Asobase,Comedy,7,Short
+Grand Blue,Comedy,8,Short
+
+Dr Stone,Adventure,8,Long
+Made in Abyss,Adventure,9,Medium
+Magi,Adventure,8,Long
+Pokemon,Adventure,7,Long
+Digimon,Adventure,7,Medium

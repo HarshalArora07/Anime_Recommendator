@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anime Recommendation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="glass">
+    <h1>🌸 Anime Recommendation 🌸</h1>
+
+    <form action="/recommend" method="post">
+        <select name="genre" required>
+            <option value="">Select Genre</option>
+            <option>Action</option>
+            <option>Adventure</option>
+            <option>Romance</option>
+            <option>Fantasy</option>
+            <option>Thriller</option>
+            <option>Drama</option>
+            <option>Sports</option>
+            <option>Horror</option>
+        </select>
+
+        <input type="number" name="rating" placeholder="Minimum Rating (1-10)" required>
+
+        <select name="length" required>
+            <option value="">Anime Length</option>
+            <option>Short</option>
+            <option>Medium</option>
+            <option>Long</option>
+        </select>
+
+        <button type="submit">Recommend</button>
+    </form>
+
+    <h2>{{ result }}</h2>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+body {
+    background-image: url("download.jpeg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+
+    background-size: cover;
+
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.glass {
+    width: 420px;
+    margin: auto;
+    margin-top: 90px;
+    padding: 30px;
+
+    /* CLEAN GLASS LOOK */
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(6px);
+
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+
+    text-align: center;
+}
+
+select, input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+}
+
+button {
+    padding: 14px 40px;
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+
+    box-shadow: 0 10px 25px rgba(255, 95, 109, 0.5);
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+h1 {
+    color: #222;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #e63946;
+    margin-top: 20px;
+}
